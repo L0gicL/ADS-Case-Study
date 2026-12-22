@@ -102,7 +102,7 @@ Die Arbeit an diesem Projekt erfolgte gemeinsam während der Lehrveranstaltungen
 ![Nutzer-Verwaltung](screenshots/1_nutzer_verwaltung.png)
 
 ### Geräte-Verwaltung
-![Geräte-Verwaltung](screenshots/2_geraete_verwaltung.png)
+![Geräte-Verwaltung](screenshots/2_geraete_vewaltung.png)
 
 ### Reservierungs-System
 ![Reservierungs-System](screenshots/3_reservierungs_system.png)
