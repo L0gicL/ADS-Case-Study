@@ -95,3 +95,20 @@ Die Tests prüfen unter anderem die Überschneidung von Reservierungszeiträumen
 ## Zusammenarbeit
 
 Die Arbeit an diesem Projekt erfolgte gemeinsam während der Lehrveranstaltungen an einem Computer. Daher wurden die Änderungen von diesem Computer aus in das gemeinsame GitHub-Repository hochgeladen. Die Inhalte und Änderungen wurden gemeinsam erarbeitet.
+
+## Screenshots der Anwendung
+
+### Nutzer-Verwaltung
+![Nutzer-Verwaltung](screenshots/1_nutzer_verwaltung.png)
+
+### Geräte-Verwaltung
+![Geräte-Verwaltung](screenshots/2_geraete_verwaltung.png)
+
+### Reservierungs-System
+![Reservierungs-System](screenshots/3_reservierungs_system.png)
+
+### Wartungs-Management
+![Wartungs-Management](screenshots/4_wartungs_management.png)
+
+### Wartungs-Management – Detailansicht
+![Wartungs-Management – Detailansicht](screenshots/4.1_wartungs_management.png)
