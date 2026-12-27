@@ -1,0 +1,21 @@
+- Hinzufügen der Screenshots ist super!
+- Singleton wurde gut umgesetzt
+- 3-Schichten Model klar und deutlich erfüllt. 
+- Vererbung gut genutzt.
+- Für die Zukunft: entweder löschen sie `main.py` oder der Inhalt aus `mockup_ui.py` dort, das wäre das beste!
+- Eine Ordnerstruktur erhöht die Übersichtlichkeit des Projekts. Teilen sie auch das UI in mehere Datein auf.
+  - ui
+    - ui_device.py
+    - ui_reservation.py
+    - ...
+  - logic
+    - devices.py
+    - maintenance_service.py
+    - reservation_service.py
+    - reservations.py
+    - serializable.py
+    - users.py
+  - database
+    - database.py
+- Diagram im UI schön!
+- 
